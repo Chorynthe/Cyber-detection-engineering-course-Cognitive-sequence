@@ -6,9 +6,9 @@ Un parcours progressif d'apprentissage et de mise en pratique en **Detection Eng
 
 ## Origine et intérêt du projet
 
-Ce dépôt est né de la volonté de dépasser la lecture passive et l'approche classique du SOC fondée sur les règles par défaut (source de fatigue d'alerte et d'angles morts), pour enseigner la détection comme une véritable discipline d'ingénierie : télémétrie maîtrisée, raisonnement causal, règles agnostiques et *Detection-as-Code*.
+Ce projet est né au fil d'une **reconversion professionnelle** et d'un double intérêt pour le **Detection Engineering** et les **sciences cognitives**. Face à la complexité d'un domaine technique exigeant, j'avais besoin de **comprendre par moi-même**, de **faire des ponts** entre les notions pour les retenir durablement et de devenir **efficace rapidement**, sans accumuler de dette d'apprentissage. En structurant ce parcours selon l'ordre cognitif plutôt que comme un manuel linéaire classique, j'ai souhaité **partager** une méthode concrète pour enseigner la détection par la télémétrie, le raisonnement causal et le *Detection-as-Code*.
 
-> **Présentation complète et contexte du projet :** consultez [`docs/ORIGINE_ET_INTERET.md`](docs/ORIGINE_ET_INTERET.md) (origine du projet, intérêt du *Detection Engineering*, méthode par séquence cognitive et public visé).
+> **De l'illusion de l'étude à la maîtrise durable :** retrouvez l'origine complète et l'argumentaire cognitif du projet dans [`docs/ORIGINE_ET_INTERET.md`](docs/ORIGINE_ET_INTERET.md).
 
 ---
 
@@ -39,7 +39,9 @@ Pour tirer un bénéfice réel de chaque séance et éviter la lecture passive :
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── ORIGINE_ET_INTERET.md
+│   ├── ORIGINE_ET_INTERET.md
+│   └── sources/
+│       └── Pourquoi-structurer-un-cours-selon-lordre-cognitif-change-tout.pdf
 └── cours-01/
     ├── cours-01.md
     ├── exercices/
