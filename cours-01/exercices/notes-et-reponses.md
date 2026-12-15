@@ -1,5 +1,7 @@
 # Cours 1 — Feuille de notes et réponses
 
+> Retour au support du cours : [`../cours-01.md`](../cours-01.md)
+
 Rédigez vos réponses ici **avant** de consulter [`../corriges/corriges.md`](../corriges/corriges.md).
 
 ---

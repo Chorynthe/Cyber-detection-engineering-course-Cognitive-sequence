@@ -1,5 +1,7 @@
 # Cours 1 — Éléments de correction (*Model Answer*)
 
+> Retour au support du cours : [`../cours-01.md`](../cours-01.md)
+
 > **Rappel :** Ne consultez cette section qu'après avoir rédigé vos propres réponses dans [`../exercices/notes-et-reponses.md`](../exercices/notes-et-reponses.md) et complété [`../exercices/powershell_evasion_a_completer.yml`](../exercices/powershell_evasion_a_completer.yml).
 
 ---
