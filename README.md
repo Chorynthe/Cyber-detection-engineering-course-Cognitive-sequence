@@ -4,6 +4,36 @@ Un parcours progressif d'apprentissage et de mise en pratique en **Detection Eng
 
 ---
 
+## TL;DR
+
+- **Le constat :** Un cours linéaire produit de l'oubli ; un SOC aux règles par défaut produit du bruit.
+- **L'approche :** Apprendre le *Detection Engineering* dans l'ordre du cerveau — comprendre avant de mémoriser.
+- **L'objectif :** Monter en compétence vite et durablement, sans dette d'apprentissage.
+
+### La séquence cognitive d'un module
+
+```mermaid
+flowchart LR
+    A["1. Amorçage : Problème & hypothèse"] --> B["2. Principes : Action, contexte, Sigma"]
+    B --> C["3. Pratique : Logs Windows/Linux & YAML"]
+    C --> D["4. Consolidation : Feynman & rappels J+3/J+7"]
+```
+
+### Les 4 piliers de la détection en un coup d'œil
+
+```text
+[1. Télémétrie] --> [2. Logique comportementale] --> [3. Detection-as-Code] --> [4. Couverture & Interfaces]
+   (Les yeux)                (Le cerveau)                (La discipline)                  (Le cap)
+```
+
+### Repères lecture rapide
+
+- **Pour qui ?** Personnes en reconversion, analystes SOC, profils Blue/Purple Team.
+- **Format :** Modules de 2h, exercices séparés des corrigés (zéro spoiler).
+- **Démarrer maintenant :** [`cours-01/cours-01.md`](cours-01/cours-01.md) · **Comprendre la méthode :** [`docs/ORIGINE_ET_INTERET.md`](docs/ORIGINE_ET_INTERET.md)
+
+---
+
 ## Origine et intérêt du projet
 
 Ce projet est né au fil d'une **reconversion professionnelle** et d'un double intérêt pour le **Detection Engineering** et les **sciences cognitives**. Face à la complexité d'un domaine technique exigeant, j'avais besoin de **comprendre par moi-même**, de **faire des ponts** entre les notions pour les retenir durablement et de devenir **efficace rapidement**, sans accumuler de dette d'apprentissage. En structurant ce parcours selon l'ordre cognitif plutôt que comme un manuel linéaire classique, j'ai souhaité **partager** une méthode concrète pour enseigner la détection par la télémétrie, le raisonnement causal et le *Detection-as-Code*.
