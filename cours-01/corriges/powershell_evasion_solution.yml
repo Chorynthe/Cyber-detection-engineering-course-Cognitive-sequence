@@ -1,0 +1,17 @@
+title: Execution PowerShell avec options de dissimulation
+status: experimental
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_programme:
+    Image|endswith: '\powershell.exe'
+  selection_options:
+    CommandLine|contains:
+      - '-nop'
+      - '-w hidden'
+      - '-enc'
+  condition: selection_programme and selection_options
+falsepositives:
+  - Scripts d'administration IT utilisant -nop légitimement
+level: medium

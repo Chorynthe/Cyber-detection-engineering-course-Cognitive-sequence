@@ -1,0 +1,13 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Éditeurs et sauvegardes temporaires
+*.swp
+*.swo
+*~
+.~lock.*#
+.vscode/
+.idea/
+*.tmp
+*.bak
